@@ -2,9 +2,10 @@
 A Django REST Framework application for setting and managing reminders with scheduling functionality
 
 
+
 ## CORE FEATURES:
     -Set reminder messages
-
+    
     -Choose notification times
 
     -Specify repetition patterns
